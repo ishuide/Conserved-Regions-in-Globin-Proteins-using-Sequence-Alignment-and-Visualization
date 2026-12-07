@@ -1,0 +1,17 @@
+commands: 
+1.open the file
+2.select chainA, chain A
+show cartoon, chainA
+
+3.select conserved, chain A and resi 2+5+17+19+28+32+34+40
+color red, conserved
+show sticks, conserved
+
+4.color orange, chain A and resi  2+5+17
+color red, chain A and resi 19+28+32+34+40
+
+5.label conserved, "%s-%s" % (chain,resi)
+
+6.Optional - color red, conserved
+show surface, chain A
+color grey, chain A

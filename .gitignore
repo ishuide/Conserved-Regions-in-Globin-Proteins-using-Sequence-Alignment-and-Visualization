@@ -1,0 +1,19 @@
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# MATLAB temporary/autosave files
+*.asv
+*.m~
+
+# IDE / OS / Office temp files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*.docx
