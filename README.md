@@ -9,7 +9,7 @@
 [![Python](https://img.shields.io/badge/Python-NetworkX%20%7C%20Matplotlib-3776AB?style=for-the-badge&logo=python&logoColor=white)](#-bonus-ppi-network-analysis)
 [![PDB](https://img.shields.io/badge/PDB-1A3N%20%7C%201A6M-00A98F?style=for-the-badge)](#-dataset--structures)
 
-*Cross-species Multiple Sequence Alignment (MSA), Shannon entropy conservation scoring, and 3D PyMOL structural mapping across mammalian Hemoglobin and Myoglobin proteins — plus a Rheumatoid Arthritis Protein–Protein Interaction (PPI) network module.*
+*Cross-species Multiple Sequence Alignment (MSA), Shannon entropy conservation scoring, and 3D PyMOL structural mapping across mammalian Hemoglobin and Myoglobin proteins — plus a Rheumatoid Arthritis Protein–Protein Interaction (PPI) network module. *
 
 [Overview](#-project-overview) •
 [Pipeline](#-pipeline--methodology) •
